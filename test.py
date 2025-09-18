@@ -1,0 +1,3 @@
+import sujanam
+
+sujanam.hello()
